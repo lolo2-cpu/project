@@ -2,10 +2,14 @@
   "name": "project",
   "version": "1.0.0",
   "scripts": {
-    "test": "node app.test.js"
+   
+    "test": "jest"
   },
   "dependencies": {
     "express": "^5.2.1",
     "supertest": "^7.1.4"
+  },
+  "devDependencies": {
+    "jest": "^30.2.0"
   }
 }
